@@ -1,0 +1,7 @@
+{
+  "name": "VisionTrade AI Journal",
+  "description": "An advanced AI-powered trading journal that analyzes chart screenshots using SMC/ICT logic to extract trade data, evaluate execution, and categorize setups.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
